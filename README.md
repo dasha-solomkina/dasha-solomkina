@@ -1,2 +1,2 @@
 ## Hi, I'm Dasha 👋
-Frontend developer with 2+ years of experience building scalable, production-ready React applications. Skilled in translating business needs into user-friendly interfaces, collaborating with cross-functional teams, and improving developer experience through testing and design system maintenance.
+Software Engineer with 2+ years of experience in UI engineering for fast-paced tech startups. Transitioned from business consulting and RevOps after building internal tools and products to solve operational bottlenecks. Experienced in web development with TypeScript, collaborating closely with Product and Design teams to translate requirements into engineering alignment and shipped code.
